@@ -1,0 +1,1017 @@
+.root {
+  -fx-font-family: "m3x6";
+  -fx-font-size: 38px;
+
+  -fx-accent: #ffcc33;
+  -fx-focus-color: #ffcc33;
+  -fx-faint-focus-color: rgba(255, 204, 51, 0.2);
+
+  -fx-text-base-color: #f4efdc;
+
+  -fx-background-color:
+    radial-gradient(
+      focus-angle 40deg,
+      focus-distance 0%,
+      center 20% 12%,
+      radius 140%,
+      #171625 0%,
+      #0d0e14 45%,
+      #07070a 100%
+    ),
+    linear-gradient(from 0% 0% to 0% 100%, #0f1019 0%, #07070a 100%);
+}
+
+.text {
+  -fx-font-smoothing-type: lcd;
+}
+
+.glass-pane {
+  -fx-background-color: rgba(0, 0, 0, 0.55);
+}
+
+.label {
+  -fx-text-fill: -fx-text-base-color;
+  -fx-font-weight: bold;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.85), 2, 0, 0, 1);
+}
+
+.label-title {
+  -fx-text-fill: #f6d786;
+  -fx-font-weight: bold;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.9), 3, 0, 0, 2);
+}
+
+.main-label {
+  -fx-text-fill: #ffdb77;
+  -fx-font-size: 58px;
+  -fx-font-weight: bold;
+  -fx-text-alignment: center;
+  -fx-effect:
+    dropshadow(gaussian, #ffcc33a6, 20, 0.28, 0, 0),
+    dropshadow(gaussian, #ffcc3340, 32, 0.0, 0, 6);
+  -fx-padding: 0;
+  -fx-background-color: transparent;
+  -fx-border-color: transparent;
+}
+
+.label-game-title {
+  -fx-text-fill: -fx-accent;
+  -fx-font-size: 88px;
+  -fx-font-weight: bold;
+
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/normal.png');
+  -fx-background-size: stretch;
+  -fx-background-repeat: no-repeat;
+  -fx-background-position: center;
+  -fx-border-width: 0;
+
+  -fx-padding: 10 24 16 24;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.94), 16, 0.24, 0, 8);
+}
+
+.label-error {
+  -fx-text-fill: #ff4545;
+  -fx-font-weight: bold;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 3, 0, 0, 2);
+}
+
+.note {
+  -fx-text-fill: rgba(244, 239, 220, 0.55);
+  -fx-font-size: 34px;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.9), 2, 0, 0, 1);
+}
+
+
+
+.text-field {
+  -fx-text-fill: -fx-text-base-color;
+  -fx-prompt-text-fill: rgba(201, 193, 164, 0.55);
+  -fx-highlight-fill: rgba(255, 204, 51, 0.28);
+  -fx-highlight-text-fill: rgba(0, 0, 0, 0.92);
+
+  -fx-background-color:
+    #000000,
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #2a2a34 0%,
+      #171720 65%,
+      #0f0f15 100%
+    ),
+    rgba(0, 0, 0, 0.35);
+  -fx-background-insets: 0, 2, 2;
+  -fx-background-radius: 6;
+
+  -fx-border-color: rgba(255, 204, 51, 0.1), rgba(0, 0, 0, 0.85);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.2, 1;
+  -fx-border-radius: 6;
+
+  -fx-padding: 8 12;
+}
+
+.text-field:focused {
+  -fx-background-color:
+    #000000,
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #343444 0%,
+      #1b1b26 65%,
+      #12121a 100%
+    ),
+    rgba(255, 204, 51, 0.06);
+  -fx-background-insets: 0, 2, 2;
+
+  -fx-border-color: rgba(255, 204, 51, 0.55), rgba(0, 0, 0, 0.92);
+
+  -fx-effect: dropshadow(gaussian, rgba(255, 204, 51, 0.22), 18, 0.25, 0, 0);
+}
+
+.dungeon-overlay {
+  -fx-background-color:
+    rgba(0, 0, 0, 0.55),
+    linear-gradient(from 0% 0% to 0% 100%, #151720 0%, #0e0f15 100%);
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 8;
+
+  -fx-border-color: rgba(0, 0, 0, 0.9), rgba(255, 204, 51, 0.16);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.4, 1;
+  -fx-border-radius: 8;
+
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.88), 26, 0.22, 0, 12);
+  -fx-padding: 28;
+}
+
+.dungeon-overlay .label {
+  -fx-text-fill: -fx-text-base-color;
+}
+
+.dungeon-overlay .button {
+  -fx-font-size: 32px;
+  -fx-padding: 10 20 12 20;
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.32);
+}
+
+.dungeon-overlay .text-field,
+.dungeon-overlay .combo-box {
+  -fx-font-size: 32px;
+}
+
+.dungeon-overlay .label-error {
+  -fx-text-fill: #ff4545;
+}
+
+.dungeon-overlay .label-title,
+.dungeon-overlay .label-game-title {
+  -fx-text-fill: -fx-accent;
+}
+
+.dungeon-overlay .button:hover {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.42);
+}
+
+.dungeon-overlay .button:focused {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.62);
+  -fx-effect: dropshadow(gaussian, rgba(255, 204, 51, 0.28), 22, 0.32, 0, 0);
+}
+
+.dungeon-overlay .text-field {
+  -fx-border-color: rgba(255, 204, 51, 0.14), rgba(0, 0, 0, 0.9);
+}
+
+.dungeon-overlay .text-field:focused {
+  -fx-border-color: rgba(255, 204, 51, 0.6), rgba(0, 0, 0, 0.92);
+  -fx-effect: dropshadow(gaussian, rgba(255, 204, 51, 0.24), 18, 0.28, 0, 0);
+}
+
+.score-overlay {
+  -fx-background-color:
+    rgba(0, 0, 0, 0.5),
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #161722 0%,
+      #0f0f16 65%,
+      #0a0a10 100%
+    );
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 10;
+
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.16);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.4, 1;
+  -fx-border-radius: 10;
+
+  -fx-padding: 10 18;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.85), 18, 0.18, 0, 8);
+}
+
+.score-overlay .label {
+  -fx-text-fill: -fx-text-base-color;
+  -fx-font-size: 38px;
+  -fx-font-weight: bold;
+
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/normal.png');
+  -fx-background-size: stretch;
+  -fx-background-repeat: no-repeat;
+  -fx-background-position: center;
+  -fx-border-width: 0;
+
+  -fx-padding: 6 12;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 1);
+}
+
+.card {
+  -fx-cursor: hand;
+
+  -fx-background-color:
+    rgba(0, 0, 0, 0.65),
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #1d1e2a 0%,
+      #141521 55%,
+      #0d0d14 100%
+    ),
+    linear-gradient(
+      from 0% 0% to 100% 0%,
+      rgba(255, 204, 51, 0.08) 0%,
+      rgba(255, 204, 51, 0) 40%,
+      rgba(255, 204, 51, 0.06) 100%
+    );
+  -fx-background-insets: 0, 1, 1;
+  -fx-background-radius: 12;
+
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.1);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.4, 1;
+  -fx-border-radius: 12;
+
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.88), 18, 0.2, 0, 8);
+}
+
+.card:hover {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.18);
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.9), 22, 0.22, 0, 10);
+}
+
+.card-common {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(201, 201, 201, 0.22);
+}
+
+.card-uncommon {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(46, 204, 113, 0.38);
+}
+
+.card-rare {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(58, 160, 255, 0.4);
+}
+
+.card-epic {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(184, 76, 255, 0.44);
+}
+
+.card-legendary {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.5);
+}
+
+.card-selected {
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.85);
+  -fx-border-width: 1.6, 2.2;
+
+  -fx-effect: dropshadow(gaussian, rgba(255, 204, 51, 0.3), 28, 0.4, 0, 0);
+}
+
+.card-selected.card-common {
+  -fx-border-color:
+    rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.85), rgba(201, 201, 201, 0.38);
+  -fx-border-insets: 0, 1, 4;
+  -fx-border-width: 1.6, 2.2, 1.2;
+}
+
+.card-selected.card-uncommon {
+  -fx-border-color:
+    rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.85), rgba(46, 204, 113, 0.55);
+  -fx-border-insets: 0, 1, 4;
+  -fx-border-width: 1.6, 2.2, 1.2;
+}
+
+.card-selected.card-rare {
+  -fx-border-color:
+    rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.85), rgba(58, 160, 255, 0.58);
+  -fx-border-insets: 0, 1, 4;
+  -fx-border-width: 1.6, 2.2, 1.2;
+}
+
+.card-selected.card-epic {
+  -fx-border-color:
+    rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.85), rgba(184, 76, 255, 0.6);
+  -fx-border-insets: 0, 1, 4;
+  -fx-border-width: 1.6, 2.2, 1.2;
+}
+
+.card-selected.card-legendary {
+  -fx-border-color:
+    rgba(0, 0, 0, 0.92), rgba(255, 204, 51, 0.92), rgba(255, 204, 51, 0.55);
+  -fx-border-insets: 0, 1, 4;
+  -fx-border-width: 1.6, 2.3, 1.2;
+}
+
+.rarity-common {
+  -fx-text-fill: #c9c9c9;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 2);
+}
+
+.rarity-uncommon {
+  -fx-text-fill: #2ecc71;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 2);
+}
+
+.rarity-rare {
+  -fx-text-fill: #3aa0ff;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 2);
+}
+
+.rarity-epic {
+  -fx-text-fill: #b84cff;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 2);
+}
+
+.rarity-legendary {
+  -fx-text-fill: #ffcc33;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.92), 2, 0, 0, 2);
+}
+
+.battle-destroyed {
+  -fx-text-fill: #ff1f1f;
+  -fx-font-size: 256px;
+  -fx-font-weight: 900;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.95), 26, 0.45, 0, 0);
+}
+
+.battle-destroyed-subtext {
+  -fx-font-size: 100px;
+  -fx-font-weight: normal;
+  -fx-text-fill: white;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.80), 12, 0.45, 0, 0);
+}
+
+.overlay {
+  -fx-background-color: rgb(0, 150, 92);
+}
+
+.main-menu {
+  -fx-background-color:
+    rgba(0, 0, 0, 0.82),
+    linear-gradient(from 0% 0% to 100% 100%, #241b15 0%, #0b0908 78%);
+  -fx-background-radius: 8;
+  -fx-border-color: rgba(255, 213, 106, 0.42);
+  -fx-border-radius: 8;
+  -fx-border-width: 1.4;
+  -fx-padding: 28 34;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.82), 24, 0.28, 0, 10);
+}
+
+.main-menu-title {
+  -fx-font-size: 60px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffd56a;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.9), 2, 0, 0, 2);
+}
+
+.main-menu .button {
+  -fx-font-size: 32px;
+}
+
+.game-table {
+  -fx-background-color: #171510;
+}
+
+.top-pane {
+  -fx-background-color: rgba(22, 20, 17, 0.92);
+  -fx-background-radius: 8;
+  -fx-border-color: rgba(247, 223, 170, 0.28);
+  -fx-border-radius: 8;
+  -fx-border-width: 2;
+  -fx-padding: 14 18;
+}
+
+.score-panel {
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/normal.png');
+  -fx-background-size: stretch;
+  -fx-background-repeat: no-repeat;
+  -fx-background-position: center;
+  -fx-border-width: 0;
+
+  -fx-font-size: 24px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #f7dfaa;
+  -fx-text-alignment: center;
+  -fx-alignment: center;
+  -fx-min-width: 220;
+  -fx-pref-width: 220;
+  -fx-min-height: 128;
+  -fx-pref-height: 128;
+  -fx-padding: 18px 26px 28px 26px;
+}
+
+.game-table-title {
+  -fx-font-size: 30px;
+  -fx-text-fill: #f7dfaa;
+  -fx-text-alignment: center;
+}
+
+.center-prompt {
+  -fx-padding: 26;
+  -fx-alignment: center;
+}
+
+.game-table-action-title {
+  -fx-font-size: 34px;
+  -fx-text-fill: #f7dfaa;
+  -fx-text-alignment: center;
+}
+
+.battle-arena-row {
+  -fx-padding: 12 22;
+  -fx-min-height: 232;
+  -fx-alignment: center;
+}
+
+.battle-result-label {
+  -fx-font-size: 26px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #f7dfaa;
+  -fx-text-alignment: center;
+}
+
+.prophecy-button-row {
+  -fx-alignment: center;
+}
+
+.table-played-card-row,
+.cinematic-card-row {
+  -fx-alignment: center;
+}
+
+.table-played-card-placeholder {
+  -fx-min-width: 114.3;
+  -fx-pref-width: 114.3;
+  -fx-max-width: 114.3;
+  -fx-min-height: 171.4;
+  -fx-pref-height: 171.4;
+  -fx-max-height: 171.4;
+}
+
+.battle-transition-overlay {
+  -fx-background-color: transparent;
+}
+
+.battle-transition-dimmer {
+  -fx-background-color: #000000;
+}
+
+.button.prophecy-button {
+  -fx-min-width: 52;
+  -fx-pref-width: 52;
+  -fx-min-height: 46;
+  -fx-padding: 7 0 10 0;
+
+  -fx-text-fill: #a83a3f;
+  -fx-background-color:
+    #171510,
+    linear-gradient(from 0% 0% to 0% 100%, #1d1a14 0%, #120f0c 100%);
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 8;
+
+  -fx-border-color: rgba(0, 0, 0, 0.9), rgba(255, 213, 106, 0.72);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.2, 1;
+  -fx-border-radius: 8;
+
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.72), 12, 0.16, 0, 4);
+}
+
+.button.prophecy-button:hover {
+  -fx-text-fill: #cf555a;
+  -fx-background-color:
+    #171510,
+    linear-gradient(from 0% 0% to 0% 100%, #231f18 0%, #15110d 100%);
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 213, 106, 0.9);
+}
+
+.button.prophecy-button:pressed {
+  -fx-padding: 9 0 8 0;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.76), 8, 0.12, 0, 2);
+}
+
+.button.prophecy-button.prophecy-button-selected {
+  -fx-text-fill: #e06d72;
+  -fx-background-color:
+    #171510,
+    linear-gradient(from 0% 0% to 0% 100%, #241b18 0%, #14100d 100%);
+  -fx-border-color: rgba(0, 0, 0, 0.92), #ffd56a;
+  -fx-effect: dropshadow(gaussian, rgba(255, 213, 106, 0.42), 18, 0.3, 0, 0);
+}
+
+.bottom-card-pane {
+  -fx-padding: 0 0 12 0;
+}
+
+.table-played-card {
+  -fx-effect: dropshadow(gaussian, rgba(255, 213, 106, 0.5), 24, 0.3, 0, 0);
+}
+
+.cinematic-played-card {
+  -fx-effect: dropshadow(gaussian, rgba(255, 213, 106, 0.72), 28, 0.36, 0, 0);
+}
+
+.card {
+  -fx-background-color: rgba(24, 22, 20, 0.86);
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(236, 198, 123, 0.72);
+  -fx-border-radius: 6;
+  -fx-border-width: 2;
+}
+
+.card-selected {
+  -fx-border-color: #ffd56a;
+  -fx-effect: dropshadow(gaussian, rgba(255, 213, 106, 0.75), 18, 0.35, 0, 0);
+}
+
+.clan-fire {
+  -fx-border-color: rgba(255, 122, 66, 0.82);
+}
+
+.clan-fire.card-selected {
+  -fx-border-color: #ff9f45;
+  -fx-effect: dropshadow(gaussian, rgba(255, 122, 66, 0.82), 18, 0.35, 0, 0);
+}
+
+.clan-fire-text {
+  -fx-text-fill: #ffbe7a;
+}
+
+.clan-water {
+  -fx-border-color: rgba(88, 187, 255, 0.82);
+}
+
+.clan-water.card-selected {
+  -fx-border-color: #6bd5ff;
+  -fx-effect: dropshadow(gaussian, rgba(88, 187, 255, 0.82), 18, 0.35, 0, 0);
+}
+
+.clan-water-text {
+  -fx-text-fill: #9bddff;
+}
+
+.clan-earth {
+  -fx-border-color: rgba(122, 199, 100, 0.82);
+}
+
+.clan-earth.card-selected {
+  -fx-border-color: #95e080;
+  -fx-effect: dropshadow(gaussian, rgba(122, 199, 100, 0.82), 18, 0.35, 0, 0);
+}
+
+.clan-earth-text {
+  -fx-text-fill: #b4ee9f;
+}
+
+.clan-shadow {
+  -fx-border-color: rgba(188, 107, 255, 0.82);
+}
+
+.clan-shadow.card-selected {
+  -fx-border-color: #d58cff;
+  -fx-effect: dropshadow(gaussian, rgba(188, 107, 255, 0.82), 18, 0.35, 0, 0);
+}
+
+.clan-shadow-text {
+  -fx-text-fill: #dfb2ff;
+}
+
+.unit-card-name {
+  -fx-font-size: 16px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #f3dfb8;
+  -fx-text-alignment: center;
+}
+
+.unit-card-name .text {
+  -fx-font-smoothing-type: gray;
+}
+
+.unit-card-placeholder {
+  -fx-background-color: rgba(236, 198, 123, 0.16);
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(236, 198, 123, 0.44);
+  -fx-border-radius: 6;
+  -fx-font-size: 18px;
+  -fx-text-fill: #f3dfb8;
+}
+
+.card-back {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0;
+  -fx-border-insets: 0;
+}
+
+.unit-card-back-placeholder {
+  -fx-background-color: rgba(0, 0, 0, 0.28);
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(255, 213, 106, 0.24);
+  -fx-border-radius: 6;
+  -fx-font-size: 22px;
+  -fx-text-fill: rgba(255, 226, 161, 0.82);
+}
+
+.unit-card-name.clan-fire-text,
+.unit-card-placeholder.clan-fire-text {
+  -fx-text-fill: #ffbe7a;
+}
+
+.unit-card-name.clan-water-text,
+.unit-card-placeholder.clan-water-text {
+  -fx-text-fill: #9bddff;
+}
+
+.unit-card-name.clan-earth-text,
+.unit-card-placeholder.clan-earth-text {
+  -fx-text-fill: #b4ee9f;
+}
+
+.unit-card-name.clan-shadow-text,
+.unit-card-placeholder.clan-shadow-text {
+  -fx-text-fill: #dfb2ff;
+}
+
+.text-field {
+  -fx-font-size: 28px;
+  -fx-background-radius: 6;
+}
+
+.choice-box {
+  -fx-font-size: 24px;
+}
+
+.button {
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/normal.png');
+  -fx-background-size: stretch;
+  -fx-background-repeat: no-repeat;
+  -fx-background-position: center;
+  -fx-border-width: 0;
+  -fx-text-fill: #f4efff;
+  -fx-font-family: "m3x6";
+  -fx-font-size: 32px;
+  -fx-font-weight: bold;
+  -fx-padding: 10px 18px;
+  -fx-cursor: hand;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 8, 0.2, 0, 3);
+}
+
+.button:hover {
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/clicked.png');
+  -fx-text-fill: #ffffff;
+  -fx-effect: dropshadow(three-pass-box, rgba(255, 126, 100, 0.4), 15, 0, 0, 0);
+}
+
+.button:pressed {
+  -fx-background-color: transparent;
+  -fx-background-image: url('/images/main_menu/clicked.png');
+  -fx-effect: innershadow(gaussian, rgba(0, 0, 0, 0.55), 10, 0.35, 0, 2);
+}
+
+.label-error {
+  -fx-font-size: 24px;
+  -fx-text-fill: #ff8e6f;
+}
+
+.rank-label {
+  -fx-margin: 32px;
+  -fx-padding: 32px;
+}
+/* Combobox (ChoiceBox / ComboBox) styles to match buttons */
+.combo-box {
+  -fx-cursor: hand;
+
+  -fx-prompt-text-fill: rgba(201, 193, 164, 0.45);
+
+  -fx-text-fill: -fx-text-base-color;
+  -fx-font-weight: bold;
+
+  -fx-background-color:
+    #0a0a10,
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #2a2a33 0%,
+      #1a1a22 55%,
+      #101017 100%
+    ),
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      rgba(255, 204, 51, 0.14) 0%,
+      rgba(255, 204, 51, 0) 65%
+    );
+  -fx-background-insets: 0, 1, 1;
+  -fx-background-radius: 6;
+
+  -fx-border-color: #2c2a22, rgba(255, 204, 51, 0.22);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1.2, 1;
+  -fx-border-radius: 6;
+
+  -fx-padding: 8 12 8 8;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.85), 18, 0.15, 0, 6);
+}
+
+.combo-box:hover {
+  -fx-background-color:
+    #0a0a10,
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #34343f 0%,
+      #20202a 55%,
+      #12121a 100%
+    ),
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      rgba(255, 204, 51, 0.2) 0%,
+      rgba(255, 204, 51, 0) 65%
+    );
+  -fx-border-color: #2c2a22, rgba(255, 204, 51, 0.3);
+}
+
+
+
+/* Popup list styling for ComboBox */
+.combo-box-popup,
+.combo-box-popup .list-view,
+.combo-box-popup .scroll-pane,
+.combo-box-popup .viewport,
+.combo-box-popup .virtual-flow,
+.combo-box .list-view {
+  -fx-background-color:
+    rgba(0,0,0,0.95),
+    linear-gradient(
+      from 0% 0% to 0% 100%,
+      #1b1b22 0%,
+      #0f0f15 100%
+    );
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(0,0,0,0.92), rgba(255,204,51,0.16);
+  -fx-border-width: 1.2, 1;
+}
+
+.combo-box .list-cell:filled:selected,
+.combo-box .list-cell:selected,
+.combo-box .list-cell:hover,
+.combo-box .list-cell {
+  -fx-text-fill: -fx-text-base-color;
+  -fx-padding: 8 12;
+  -fx-background-color: transparent;
+  -fx-border-color: transparent;
+}
+
+.combo-box-popup .list-cell {
+  -fx-text-fill: -fx-text-base-color;
+  -fx-padding: 8 12;
+  -fx-background-color: #151720;
+  -fx-border-color: transparent;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+  -fx-background-color: #3b2c0c;
+  -fx-background-insets: 0, 1;
+}
+
+.combo-box .arrow-button {
+  -fx-padding: 0 0 0 0;
+}
+
+.combo-box .arrow {
+  -fx-fill: -fx-text-base-color;
+  -fx-scale-x: 0.78;
+  -fx-scale-y: 0.78;
+  -fx-translate-x: 4;
+}
+
+.combo-box-popup .scroll-bar:vertical,
+.combo-box .list-view .scroll-bar {
+  -fx-pref-width: 12;
+  -fx-background-color: transparent;
+  -fx-padding: 4 2 4 2;
+}
+
+.combo-box-popup .scroll-bar .track {
+  -fx-background-color: transparent;
+}
+
+.combo-box-popup .scroll-bar .thumb {
+  -fx-background-color: linear-gradient(#2e2e36, #1b1b22);
+  -fx-background-insets: 0;
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(0,0,0,0.9), rgba(255,204,51,0.2);
+  -fx-border-width: 1, 1;
+  -fx-min-height: 20;
+}
+
+.combo-box-popup .scroll-bar .thumb:hover {
+  -fx-background-color: linear-gradient(#3a3a43, #24232a);
+  -fx-border-color: rgba(255,204,51,0.42);
+}
+
+.combo-box-popup .scroll-bar .increment-button,
+.combo-box-popup .scroll-bar .decrement-button {
+  -fx-scale-x: 0.5;
+  -fx-scale-y: 0.5;
+  -fx-padding: 2;
+}
+
+
+
+.button.card-info-button {
+  -fx-min-width: 24;
+  -fx-pref-width: 24;
+  -fx-max-width: 24;
+  -fx-min-height: 24;
+  -fx-pref-height: 24;
+  -fx-max-height: 24;
+
+  -fx-padding: 0 0 2 0;
+  -fx-font-size: 16px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffe6a5;
+
+  -fx-background-color:
+    rgba(0, 0, 0, 0.82),
+    linear-gradient(from 0% 0% to 0% 100%, #4a3320 0%, #17100c 100%);
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 12;
+
+  -fx-border-color: rgba(0, 0, 0, 0.92), rgba(255, 213, 106, 0.92);
+  -fx-border-insets: 0, 1;
+  -fx-border-width: 1, 1.2;
+  -fx-border-radius: 12;
+
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.82), 8, 0.2, 0, 2);
+}
+
+.button.card-info-button:hover {
+  -fx-text-fill: #fff4c8;
+  -fx-background-color:
+    rgba(0, 0, 0, 0.86),
+    linear-gradient(from 0% 0% to 0% 100%, #6a4424 0%, #24140d 100%);
+  -fx-border-color: rgba(0, 0, 0, 0.92), #ffd56a;
+}
+
+.button.card-info-button:pressed {
+  -fx-padding: 1 0 1 0;
+}
+
+.card-info-popup {
+  -fx-background-color: transparent;
+  -fx-background-radius: 0;
+  -fx-border-color: transparent;
+  -fx-padding: 0;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.92), 28, 0.34, 0, 12);
+}
+
+.card-info-scroll {
+  -fx-background:
+    rgba(0, 0, 0, 0.92),
+    linear-gradient(from 0% 0% to 100% 100%, #241b15 0%, #0b0908 78%);
+  -fx-background-color:
+    rgba(0, 0, 0, 0.92),
+    linear-gradient(from 0% 0% to 100% 100%, #241b15 0%, #0b0908 78%);
+  -fx-background-insets: 0, 0;
+  -fx-background-radius: 10;
+  -fx-border-color: transparent;
+  -fx-border-width: 0;
+  -fx-padding: 14 12 14 14;
+}
+
+.card-info-scroll > .viewport {
+  -fx-background-color: transparent;
+}
+
+.card-info-scroll .corner {
+  -fx-background-color: transparent;
+}
+
+.card-info-scroll .scroll-bar:vertical {
+  -fx-background-color: transparent;
+  -fx-pref-width: 10;
+  -fx-padding: 0 0 0 3;
+}
+
+.card-info-scroll .scroll-bar:horizontal {
+  -fx-opacity: 0;
+  -fx-pref-height: 0;
+  -fx-max-height: 0;
+}
+
+.card-info-scroll .scroll-bar:vertical .track {
+  -fx-background-color: rgba(255, 213, 106, 0.09);
+  -fx-background-radius: 8;
+}
+
+.card-info-scroll .scroll-bar:vertical .thumb {
+  -fx-background-color:
+    rgba(0, 0, 0, 0.55),
+    linear-gradient(from 0% 0% to 0% 100%, #ffd56a 0%, #9f6b28 100%);
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 8;
+}
+
+.card-info-scroll .scroll-bar:vertical .thumb:hover {
+  -fx-background-color:
+    rgba(0, 0, 0, 0.58),
+    linear-gradient(from 0% 0% to 0% 100%, #fff0aa 0%, #c98831 100%);
+}
+
+.card-info-scroll .scroll-bar:vertical .increment-button,
+.card-info-scroll .scroll-bar:vertical .decrement-button {
+  -fx-background-color: transparent;
+  -fx-padding: 0;
+  -fx-pref-height: 0;
+  -fx-opacity: 0;
+}
+
+.card-info-scroll .scroll-bar:vertical .increment-arrow,
+.card-info-scroll .scroll-bar:vertical .decrement-arrow {
+  -fx-padding: 0;
+  -fx-shape: "";
+}
+
+.button.card-info-close-button {
+  -fx-min-width: 28;
+  -fx-pref-width: 28;
+  -fx-max-width: 28;
+  -fx-min-height: 28;
+  -fx-pref-height: 28;
+  -fx-max-height: 28;
+  -fx-padding: 0 0 2 0;
+  -fx-font-size: 20px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #f6d992;
+  -fx-background-color: rgba(0, 0, 0, 0.62);
+  -fx-background-radius: 14;
+  -fx-border-color: transparent;
+  -fx-border-width: 0;
+}
+
+.button.card-info-close-button:hover {
+  -fx-text-fill: #fff4c8;
+  -fx-background-color: rgba(80, 42, 31, 0.88);
+}
+
+.card-info-panel {
+  -fx-background-color:
+    rgba(9, 8, 7, 0.54),
+    linear-gradient(from 0% 0% to 100% 100%, rgba(255, 213, 106, 0.1) 0%, rgba(255, 213, 106, 0) 55%);
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 8;
+  -fx-border-color: transparent;
+  -fx-border-width: 0;
+  -fx-padding: 18;
+}
+
+.card-info-title {
+  -fx-font-size: 38px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffd56a;
+  -fx-effect: dropshadow(one-pass-box, rgba(0, 0, 0, 0.9), 2, 0, 0, 1);
+}
+
+.card-info-subtitle {
+  -fx-font-size: 22px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #a83a3f;
+}
+
+.card-info-section {
+  -fx-background-color: rgba(255, 213, 106, 0.055);
+  -fx-background-radius: 6;
+  -fx-border-color: rgba(255, 213, 106, 0.14);
+  -fx-border-radius: 6;
+  -fx-padding: 10 12;
+}
+
+.card-info-section-title {
+  -fx-font-size: 24px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #f7dfaa;
+}
+
+.card-info-body {
+  -fx-font-size: 20px;
+  -fx-font-weight: normal;
+  -fx-text-fill: #f1d8af;
+  -fx-line-spacing: 2;
+}

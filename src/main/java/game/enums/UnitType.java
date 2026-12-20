@@ -1,0 +1,5 @@
+package game.enums;
+
+public enum UnitType {
+    OVERLORD, RAIDER, ORACLE, SCOUT, SHADOW, CLAN_UNIT, CLAN_KING, SHAPESHIFTER, LEVIATHAN
+}

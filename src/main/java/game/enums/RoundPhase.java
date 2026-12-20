@@ -1,0 +1,5 @@
+package game.enums;
+
+public enum RoundPhase {
+    PROPHECY, PLAY_UNIT, DECLARE_SHAPESHIFTER_IDENTITY, BATTLE, ROUND_SUMMARY, GAME_OVER;
+}
