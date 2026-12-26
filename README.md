@@ -22,7 +22,7 @@ A prophecy-and-battle strategy game under the Eternal Eclipse
 
 ![Fire and Earth units facing each other beneath the eclipse](docs/screenshots/04-Battle.png)
 
-*Battle screenshot color-graded to match the gallery.*
+
 
 
 ---
