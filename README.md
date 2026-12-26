@@ -4,6 +4,27 @@
 
 A prophecy-and-battle strategy game under the Eternal Eclipse
 
+## Gameplay Screenshots
+
+### Main Menu
+
+![Main menu with player setup and game options](docs/screenshots/01-Menu.png)
+
+### Prophecy Phase
+
+![Players choose their prophecy for the round](docs/screenshots/02-Prophecy.png)
+
+### Card Selection
+
+![Player hand, score and round information during card selection](docs/screenshots/03-Table.png)
+
+### Battle Arena
+
+![Fire and Earth units facing each other beneath the eclipse](docs/screenshots/04-Battle.png)
+
+*Battle screenshot color-graded to match the gallery.*
+
+
 ---
 
 ## Setup
